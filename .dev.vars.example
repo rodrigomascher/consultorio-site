@@ -1,0 +1,3 @@
+# Copie para .dev.vars para testar localmente (npm run dev).
+# Em produção use: npx wrangler secret put SETUP_TOKEN
+SETUP_TOKEN=troque-por-um-codigo-longo-e-aleatorio

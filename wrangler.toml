@@ -1,0 +1,14 @@
+name = "consultorio-site"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# Arquivos estáticos (CSS, JS do site e o painel em /admin/)
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Banco de dados (textos, fotos, blog, agenda, mensagens, login)
+[[d1_databases]]
+binding = "DB"
+database_name = "consultorio-db"
+database_id = "COLE_AQUI_O_ID_GERADO_PELO_COMANDO_d1_create"
