@@ -11,4 +11,4 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "consultorio-db"
-database_id = "COLE_AQUI_O_ID_GERADO_PELO_COMANDO_d1_create"
+database_id = "8a1c60a4-30c1-4343-9d95-05a44dfbecab"
